@@ -1,1 +1,1 @@
-# Halloween-Sale-algo
+# Halloween-Sale-algo The function simulates buying games, decreasing the price by d after each purchase but not below m, until the budget s is exhausted. It counts how many games can be bought with the available money.
